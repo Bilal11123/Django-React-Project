@@ -47,3 +47,19 @@ A full-stack **Notes Application** built with **Django REST Framework** (backend
 ```bash
 git clone https://github.com/Bilal11123/notes-app.git
 cd notes-app
+```
+---
+## ⚙️ Run Code
+
+### Open a cmd for backend
+```bash
+cd backend
+pip install -r requirements.txt
+python manage.py runserver
+```
+
+### Open another cmd for frontend
+```bash
+cd frontend
+npm run dev
+```
